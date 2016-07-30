@@ -1,0 +1,18 @@
+P101 est un projet de FPS cubique multijoueur.
+
+
+# Roadmap
+* 0.1 : ajout du lua + opengl
+ * 0.1.0 : initial
+ * 0.1.1 : implémentation du lua (avec sbl 1.0)
+ * 0.1.2 : support des "maps"
+* 0.2 : support de l'interface
+ * 0.2.0 : support des "slots" + lutins
+ * 0.2.1 : support des "calques"
+* 0.3 : interactions
+ * 0.3.0 : gestion des hitboxes (rectangulaires)
+ * 0.3.1 : gestion physique (vitesse, gravité)
+ * 0.3.2 : support des fichiers .map
+ * 0.3.3 : support des fichiers .geo (forme géométrique 3d)
+* 0.4 : réseau
+* 0.5 : son

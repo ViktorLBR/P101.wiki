@@ -5,6 +5,7 @@ SBL est le binder permettant d'utiliser le lua. Il permet au lua de créer des c
 * sbl_set([nvar],[val]) (v1.0) permet de modifier la valeur d'un champ de l'élément chargé
 * sbl_get([nvar]) (v1.0) permet d'obtenir la valeur d'un champ de l'élément chargé
 * sbl_exec([meth], [arg1], [arg2], ...) (v1.0) exécute une méthode de l'élément chargé
+* sbl_getcible() (v1.0) retourne le nadr de l'élément chargé
 * sbl_charger([nadr]) (v1.0) charge un élément à partir de son nadr
 * sbl_fermer() (v1.0) décharge la cible (l'élément chargé)
 * sbl_libelement([nadr], [nom]) (v1.1) crée un patern à partir d'une COPIE de l'élément correspondant

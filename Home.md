@@ -9,9 +9,10 @@ Ces mises à jours couvrent le noyau C++ uniquement, l'éditeur et le jeu en lui
  * 0.1.2 : support sbl 1.1 et ext1 (branche expérimentale actuelle)
  * 0.1.3 : ajout de la caméra et de SceneOpenGl à la SBL
 * 0.2 : support de l'interface
- * 0.2.0 : support des "slots" + lutins
- * 0.2.1 : support des "calques"
- * 0.2.2 : support sbl 1.2 et ext2
+ * 0.2.0 : support des "slots"
+ * 0.2.1 : support des lutins
+ * 0.2.2 : support des calques (pour lutins)
+ * 0.2.3 : support sbl 1.2 et ext2
 * 0.3 : interactions
  * 0.3.0 : ajout des vecteurs en lua (3d et 2d)
  * 0.3.1 : gestion des hitboxes (rectangulaires)

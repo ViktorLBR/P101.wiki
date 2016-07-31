@@ -1,0 +1,1 @@
+La classe ``Bloc`` est la classe utilisée par ``BlocMap`` pour stocker les Shaders/Textures des blocs. Elle a un pointeur vers une ``Caisse`` qui elle gère l'affichage.

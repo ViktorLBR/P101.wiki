@@ -9,6 +9,7 @@ P101 est un projet de FPS cubique multijoueur.
 * 0.2 : support de l'interface
  * 0.2.0 : support des "slots" + lutins
  * 0.2.1 : support des "calques"
+ * 0.2.2 : support sbl 1.2 et ext2
 * 0.3 : interactions
  * 0.3.0 : gestion des hitboxes (rectangulaires)
  * 0.3.1 : gestion physique (vitesse, gravité)

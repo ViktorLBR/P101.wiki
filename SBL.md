@@ -6,9 +6,10 @@ Deux librairies devraient sortir avec la SBL 1.1 et 1.2, ext1 et ext2. Elles con
 
 
 ## L'interface C++
-Au niveau du C++, les éléments/paterns sont enregistrés dans des std::map (à ne pas confondre avec BlocMap) dans la classe sblHub. Il s'agit d'une classe unique, accessible par tout le programme par le pointeur hub_lua. La cible (ou élément de travail) y est également enregistré. Sont fonctionnement se base sur la copie :
+Au niveau du C++, les éléments/paterns sont enregistrés dans des std::map (à ne pas confondre avec BlocMap) dans la classe sblHub. Il s'agit d'une classe unique, accessible par tout le programme par le pointeur hub_lua. La cible (ou élément de travail) y est également enregistré. Son fonctionnement se base sur la copie :
 * Lorsque le C++ veut enregistrer un patern, il utilise une fonction Copie() qui duplique la classe pour enregistrer un patern.
 * Lorsqu'un script lua veut créer un élément, Copie() est utilisée à nouveau
+
 C'est donc la fonction/méthode Copie(), propre à chaque classe, qui détermine les données transmises. Or, la gestion de l'affichage se fait par un appel de la fonction afficher() par la classe SceneOpenGL. Donc, une classe gérant l'affichage opengl (comme BlocMap alias map) ne peut pas être copié (ou alors l'affichage n'aura pas lieu). Cela devrait se corriger avec la SBL 1.1 ou 1.2.
 
 ## Fonctions lua

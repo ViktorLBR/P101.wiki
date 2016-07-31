@@ -1,6 +1,17 @@
 SBL est le binder permettant d'utiliser le lua. Il permet au lua de créer des classes C++ (via les "paterns") pour les modifier (variables et callback) et exécuter des méthodes. Ces classes manipulables sont les éléments. Chaque élément est identifié par un nadr (Numéro d'ADResse). Lors de la création d'un élément à partir d'un patern, le script reçoit un nadr. Pour pouvoir interagir avec cette classe, l'élément doit être chargé. Un seul élément peut être chargé à la fois, ce qui oblige à le décharger (par sécurité) à la fin de la manipulation.
 
-# Fonctions lua
+
+## Ext1 et Ext2
+Deux librairies devraient sortir avec la SBL 1.1 et 1.2, ext1 et ext2. Elles contiendront des fonctions (écrites en lua) pour faciliter l'utilisation des fonctions/variables/classes C++. Leur emploi sera recommandé car la surcouche permettra de créer des patchs facilement, et de faciliter les évolutions de la SBL. Les deux librairies se présenteront sous la forme de fichiers .lua exécutés depuis config.lua, il sera donc possible de les désactiver. Par contre, la surcouche pourra entraîner des performances plus basses, les scripts haute vitesse auront donc intérêt à s'en passer.
+
+
+## L'interface C++
+Au niveau du C++, les éléments/paterns sont enregistrés dans des std::map (à ne pas confondre avec BlocMap) dans la classe sblHub. Il s'agit d'une classe unique, accessible par tout le programme par le pointeur hub_lua. La cible (ou élément de travail) y est également enregistré. Sont fonctionnement se base sur la copie :
+* Lorsque le C++ veut enregistrer un patern, il utilise une fonction Copie() qui duplique la classe pour enregistrer un patern.
+* Lorsqu'un script lua veut créer un élément, Copie() est utilisée à nouveau
+C'est donc la fonction/méthode Copie(), propre à chaque classe, qui détermine les données transmises. Or, la gestion de l'affichage se fait par un appel de la fonction afficher() par la classe SceneOpenGL. Donc, une classe gérant l'affichage opengl (comme BlocMap alias map) ne peut pas être copié (ou alors l'affichage n'aura pas lieu). Cela devrait se corriger avec la SBL 1.1 ou 1.2.
+
+## Fonctions lua
 * v1.0 :
  * ``sbl_create([nom_patern])`` permet de créer un élément à partir d'un patern, retourne le nadr de l'élément
  * ``sbl_set([nvar],[val])`` permet de modifier la valeur d'un champ de l'élément chargé

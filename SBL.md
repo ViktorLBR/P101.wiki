@@ -2,7 +2,7 @@ SBL est le binder permettant d'utiliser le lua. Il permet au lua de créer des c
 
 
 ### Ext1 et Ext2
-Deux librairies devraient sortir avec la SBL 1.1 et 1.2, ext1 et ext2. Elles contiendront des fonctions (écrites en lua) pour faciliter l'utilisation des fonctions/variables/classes C++. Leur emploi sera recommandé car la surcouche permettra de créer des patchs facilement, et de faciliter les évolutions de la SBL. Les deux librairies se présenteront sous la forme de fichiers .lua exécutés depuis config.lua, il sera donc possible de les désactiver. Par contre, la surcouche pourra entraîner des performances plus basses, les scripts haute vitesse auront donc intérêt à s'en passer.
+Deux librairies devraient sortir avec la SBL 1.1 et 1.2, ext1 et ext2. Elles contiendront des fonctions (écrites en lua) pour faciliter l'utilisation des fonctions/variables/classes C++. Leur emploi sera recommandé car la surcouche permettra de créer des patchs facilement, et de faciliter les évolutions de la SBL. Les deux librairies se présenteront sous la forme de fichiers .lua exécutés depuis config.lua, il sera donc possible de les désactiver. Par contre, la surcouche pourra entraîner des performances plus basses, les scripts haute vitesse auront donc intérêt à s'en passer. Les ext n'ont aucun impact sur l'implémentation C++.
 
 
 ### L'interface C++
@@ -29,3 +29,16 @@ C'est donc la fonction/méthode Copie(), propre à chaque classe, qui détermine
  * ``sbl_callbackdel([func], [nomexec])`` enlève la callback correspondante
  * ``sbl_vardel([nom])`` supprime la varibale (lua)
  * ``sbl_delete([nadr])`` permet de supprimer un élément à partir de son nadr
+
+
+### Liste des paterns
+* bloc : classe C++ Bloc
+* map : classe C++ SBL_Cubix::BlocMap (copie non fonctionnelle)
+
+
+### Liste des éléments standards
+* map : accessible via map_nadr, de patern map
+
+
+### Historique
+* 0.1.1 : implémentation de la SBL 1.0b (variante de la 1.0a au niveau de l'interface C++)

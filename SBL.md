@@ -1,7 +1,11 @@
 SBL est le binder permettant d'utiliser le lua. Il permet au lua de créer des classes C++ (via les "paterns") pour les modifier (variables et callback) et exécuter des méthodes. Ces classes manipulables sont les éléments. Chaque élément est identifié par un nadr (Numéro d'ADResse). Lors de la création d'un élément à partir d'un patern, le script reçoit un nadr. Pour pouvoir interagir avec cette classe, l'élément doit être chargé. Un seul élément peut être chargé à la fois, ce qui oblige à le décharger (par sécurité) à la fin de la manipulation.
 
 
-### Ext1 et Ext2
+### Ext0/1/2
+
+#### Ext 0
+
+#### Ext 1/2
 Deux librairies devraient sortir avec la SBL 1.1 et 1.2, ext1 et ext2. Elles contiendront des fonctions (écrites en lua) pour faciliter l'utilisation des fonctions/variables/classes C++. Leur emploi sera recommandé car la surcouche permettra de créer des patchs facilement, et de faciliter les évolutions de la SBL. Les deux librairies se présenteront sous la forme de fichiers .lua exécutés depuis config.lua, il sera donc possible de les désactiver. Par contre, la surcouche pourra entraîner des performances plus basses, les scripts haute vitesse auront donc intérêt à s'en passer. Les ext n'ont aucun impact sur l'implémentation C++.
 
 

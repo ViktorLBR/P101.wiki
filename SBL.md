@@ -24,11 +24,11 @@ C'est donc la fonction/méthode Copie(), propre à chaque classe, qui détermine
 * v1.1 :
  * ``sbl_libelement([nadr], [nom])`` crée un patern à partir d'une COPIE de l'élément correspondant
  * ``sbl_callbackadd([func], [nomexec])`` ajoute <func> callback à la fonction <nomexec> de l'élément
- * ``sbl_varadd([nom])`` ajoute une variable (seulement pour le lua)
 * v1.2 :
  * ``sbl_callbackdel([func], [nomexec])`` enlève la callback correspondante
  * ``sbl_vardel([nom])`` supprime la varibale (lua)
  * ``sbl_delete([nadr])`` permet de supprimer un élément à partir de son nadr
+ * ``sbl_varadd([nom])`` ajoute une variable (seulement pour le lua)
 
 
 ### Liste des paterns

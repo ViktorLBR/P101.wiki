@@ -45,4 +45,5 @@ C'est donc la fonction/méthode Copie(), propre à chaque classe, qui détermine
 
 
 ### Historique
-* 0.1.1 : implémentation de la SBL 1.0b (variante de la 1.0a au niveau de l'interface C++)
+* 0.1.1b : ajout de ext0
+* 0.1.1a : implémentation de la SBL 1.0b (variante de la 1.0a au niveau de l'interface C++)

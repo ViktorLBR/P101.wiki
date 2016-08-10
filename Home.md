@@ -15,8 +15,8 @@ Ces mises à jours couvrent le noyau C++ uniquement, l'éditeur et le jeu en lui
  * 0.1.0 : initial
  * 0.1.1a : implémentation du lua (avec sbl 1.0) + support des "maps" 
  * 0.1.1b : publication de ext0
- * 0.1.2 : support sbl 1.1 (branche stable actuelle)
- * 0.1.3 : ajout de la caméra et de SceneOpenGl à la SBL (branche stable actuelle)
+ * 0.1.2 : support sbl 1.1a
+ * 0.1.3 : ajout SceneOpenGl pour SBL (version 1.1b) (branche stable actuelle)
 * 0.2 : support de l'interface (août)
  * 0.2.0 : support des "slots" (~11/08)
  * 0.2.1 : support des lutins (~14/08)

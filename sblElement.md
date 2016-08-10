@@ -1,0 +1,1 @@
+La classe C++ sblElement est la classe de base de l'interface lua de la sbl. Elle n'a qu'un champ modifiable depuis le lua : 'nom'.

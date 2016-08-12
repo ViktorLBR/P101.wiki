@@ -18,7 +18,8 @@ Ces mises à jours couvrent le noyau C++ uniquement, l'éditeur et le jeu en lui
  * 0.1.2 : support sbl 1.1a
  * 0.1.3 : ajout SceneOpenGl pour SBL (version 1.1b) (branche stable actuelle)
 * 0.2 : support de l'interface (août)
- * 0.2.0 : support des "slots" (~11/08)
+ * 0.2.0a : support des "slots" (~12/08)
+ * 0.2.0b : support de la classe C++ input avec les slots (~13/08)
  * 0.2.1 : support des lutins (~14/08)
  * 0.2.2 : support des calques (pour lutins) (~15/08)
  * 0.2.3 : support sbl 1.2 (~19/08)

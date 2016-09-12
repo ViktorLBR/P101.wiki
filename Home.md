@@ -27,25 +27,20 @@ Ces mises à jours couvrent le noyau C++ uniquement, l'éditeur et le jeu en lui
  * 0.3.0 : gestion des hitboxes (rectangulaires/capsules/sphères)/C++
  * 0.3.1 : gestion physique (vitesse, gravité)/C++
  * 0.3.2 : systèmes d'arbre de noeuds pour les animations, vue FPS
-* 0.4 : édition
+* 0.4 : édition (octobre)
  * 0.4.1 : support des fichiers .geo (forme géométrique 3d)
  * 0.4.2 : édition "squelette" + fichiers .anim
  * 0.4.3 : support des fichiers .map
  * 0.4.4 : ajout de l'édition de fichiers .map/.geo/.lua sur l'application
-* 0.5 : réseau (octobre)
+* 0.5 : réseau
  * 0.5.0 : connections pairs à pairs
  * 0.5.1 : connections client/serveur
  * 0.5.2 : système multijoueur
-* 0.6 : son (novembre)
- * 0.6.0 : support initial de sons
- * 0.6.1 : sons 3D
- * 0.6.2 : stéréo
-* 0.7 : améliorations graphiques générales, éclairage & optimisations (ordre de priorité)
- * suppression des faces arrières (cubes)
- * gestion de l'éclairage de base (diffuse/spéculaire/ambiante)
- * support des ombres (soleil)
- * support MSAA, filtrage anisostrope
 
 Patch (optionnels):
- * audio+ (post 0.6): support d'effet Dopler, d'atténuation du son
- * Alien (post 0.7): support du SSAO (l'occlusion ambiante), du bloom, des cubemaps & de l'ombrage dynamique)
+ * audio (post 0.1): support du son 3D/global/stéréo
+ * audio+ (post audio et 0.3): support d'effet Dopler, d'atténuation du son
+ * Opti (post 0.1): support de la suppression des faces arrières
+ * FX (post 0.1 et probablement Opti): support MSAA/Anisotrope
+ * Shadow (post 0.1 et probablement FX): support des ombres et de l'éclairage de base
+ * Shadow+ (post Shadow): support du SSAO (l'occlusion ambiante), du bloom, des cubemaps & de l'ombrage dynamique)

@@ -21,8 +21,7 @@ Ces mises à jours couvrent le noyau C++ uniquement, l'éditeur et le jeu en lui
  * 0.2.0 : support des slots et des lutins (branche expérimentale)
  * 0.2.1 : support du texte et des zones d'affichage
  * 0.2.2 : implémentation de la ligne de commande
- * 0.2.3 : support des coordonnés relatives, support sbl 1.2
- * 0.2.4 : système de ressources globales, simplification des "banques" des version précédentes
+ * 0.2.3 : support des coordonnés relatives
 * 0.3 : interactions (fin septembre - début octobre)
  * 0.3.0 : gestion des hitboxes (rectangulaires/capsules/sphères)/C++
  * 0.3.1 : gestion physique (vitesse, gravité)/C++
@@ -40,7 +39,9 @@ Ces mises à jours couvrent le noyau C++ uniquement, l'éditeur et le jeu en lui
 Patch (optionnels):
  * audio (post 0.1): support du son 3D/global/stéréo
  * audio+ (post audio et 0.3): support d'effet Dopler, d'atténuation du son
- * Opti (post 0.1): support de la suppression des faces arrières
+ * sbl 1.2 (post sbl 1.1b): support de la sécurité des catégories et des variables lua permanentes
+ * GRG (post 0.1): gestion des ressources globale, réécriture des banques existantes et accès lua direct (simplification et optimisation de la mémoire)
+ * Opti (post GRG): support de la suppression des faces arrières
  * FX (post 0.1 et probablement Opti): support MSAA/Anisotrope
  * Shadow (post 0.1 et probablement FX): support des ombres et de l'éclairage de base
  * Shadow+ (post Shadow): support du SSAO (l'occlusion ambiante), du bloom, des cubemaps & de l'ombrage dynamique)

@@ -36,12 +36,13 @@ Ces mises à jours couvrent le noyau C++ uniquement, l'éditeur et le jeu en lui
  * 0.5.1 : connections client/serveur
  * 0.5.2 : système multijoueur
 
-Patch (optionnels):
+Patchs (optionnels):
  * audio (post 0.1): support du son 3D/global/stéréo
  * audio+ (post audio et 0.3): support d'effet Dopler, d'atténuation du son
  * sbl 1.2 (post sbl 1.1b): support de la sécurité des catégories et des variables lua permanentes
  * GRG (post 0.1): gestion des ressources globale, réécriture des banques existantes et accès lua direct (simplification et optimisation de la mémoire)
- * Opti (post GRG): support de la suppression des faces arrières
+ * Opti (probablement post GRG): support de la suppression des faces arrières
  * FX (post 0.1 et probablement Opti): support MSAA/Anisotrope
  * Shadow (post 0.1 et probablement FX): support des ombres et de l'éclairage de base
- * Shadow+ (post Shadow): support du SSAO (l'occlusion ambiante), du bloom, des cubemaps & de l'ombrage dynamique)
+ * Shade (post Shadow): support correction gamma/HDR (plus de détails d'éclairage)
+ * Shadow+ (post Shadow et probablement Shade): support du SSAO (occlusion ambiante), du bloom & de l'ombrage dynamique

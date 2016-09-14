@@ -20,8 +20,11 @@ Ces mises à jours couvrent le noyau C++ uniquement, l'éditeur et le jeu en lui
 * 0.2 : support de l'interface (septembre)
  * 0.2.0 : support des slots et des lutins (branche stable actuelle)
  * 0.2.1a : amélioration du systèmes de lutin, optimisations des shaders (W.I.P/Debug)
- * 0.2.1b : support des coordonnés relatives (W.I.P/Dev)
+ * 0.2.1b : support des "lutins" récursifs
+ * 0.2.1c : support des coordonnés relatives (W.I.P/Dev)
  * 0.2.2 : support des boîtes de texte (W.I.P/Dev)
+ * 0.2.3a : support des calques
+ * 0.2.3b : support des calques récursifs
  * 0.2.3 : implémentation de la ligne de commande
 * 0.3 : interactions (fin septembre - début octobre)
  * 0.3.0 : gestion des hitboxes (rectangulaires/capsules/sphères)/C++

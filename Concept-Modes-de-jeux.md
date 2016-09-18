@@ -41,10 +41,11 @@ Les joueurs sans distinction de leurs rôles peuvent acheter de l'équipement en
  * des G18 (policiers par défaut environ 200€)
  * des deagles (environ 300€)
  * des gilets par balles (environ 150€)
- * des casques (environ 100€)
+ * des casques (gardes du corps et policiers uniquement environ 100€)
  * des MP5 (gardes du corps et policiers uniquement environ 500€)
  * des AK (environ 1000€)
  * des FAMAS (gardes du corps et policiers uniquement environ 1250€)
+
 Les policiers ont par défaut des G18 et le tueur un couteau. Il est possible de looter des revolvers, des haches et des couteau ainsi que des munitions.
 
 Les joueurs de l'argent "compte" et de l'argent "cash". L'argent compte est versé aux joueur cité dans le testament tandis que le cash est conservé sur le joueur. A la mort du joueur, 50% de l'argent est détruit et 50% devient récupérable. Ce "cash" peut être caché. N'importe quel joueur peut le prendre, mais il persiste à chaque manche. Il est possible de lancer du cash afin de procéder à des échanges au cours du jeu.

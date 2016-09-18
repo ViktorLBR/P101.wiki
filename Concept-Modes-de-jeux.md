@@ -1,6 +1,6 @@
 
 ## Survie
-Le joueur doit survivre face à des zombies, des ennemis et des joueurs. Il peut looter des équipements mais démarre avec rien ou presque.
+Le joueur doit survivre face à des zombies, des ennemis et des joueurs. Il peut looter des équipements mais démarre avec rien ou presque. Il pourrait aussi crafter des items, et construire des maisons.
 
 ## FPS
 

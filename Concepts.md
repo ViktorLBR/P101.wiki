@@ -1,0 +1,1 @@
+Tous les concepts pouvant être intégrés au P101 doivent avoir une page Concepts/Nomduconcept.

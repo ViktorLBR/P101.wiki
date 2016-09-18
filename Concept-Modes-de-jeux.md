@@ -12,7 +12,7 @@ Il pourrait y avoir une rotation des officiers :
  * avec le score
  * à chaque capture
 
-### CTF
+Variante CTF:
 Chaque équipe a une base. Pour faire réapparaître leurs coéquipiers, ils doivent récupérer un drapeau unique au milieu du champ de bataille.
 
 ### Prisonniers

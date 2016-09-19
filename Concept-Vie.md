@@ -10,8 +10,6 @@ La vie pourrait infliger des pénalités de :
  * De vitesse de déplacement, avec une vitesse réduite à 50% (par exemple) à 1HP
  * De contrôle, la sensibilité serait légèrement décalée avec un délai qui augmente avec un niveau de vie bas
 
-Les méditkits pourraient régénérer la vie au cours du temps, par exemple 1HP/s pendant une minute permet de régénérer 60% de la vie.
-
 ## L'Armure
 L'armure serait de deux (ou trois) types différents : 
  * Protection (en %): dégâts = dégâts - protection
@@ -26,4 +24,5 @@ Les effets (de soins, de poison, etc...) pourrait fonctionner avec le modèle su
  * Une valeur d'absorbance indique quel pourcentage de la quantité est ajouté à la valeur d'effet par seconde
  * La valeur d'effet, modifie la puissance de l'effet
  * Une valeur de persistance, indique quel pourcentage de valeur d'effet est enlevé à chaque seconde
+
 Cela permet d'avoir des effets non immédiats, qui varient en fonction du temps.

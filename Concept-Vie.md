@@ -6,6 +6,16 @@ La vie (sur une base 100) est complétée par une valeur d'hémorragie. A chaque
 Le niveau d'hémorragie pourrait baisser légèrement à chaque seconde (0.1/s) ou alors être diminué avec des bandages. Il pourrait aussi augmenter si le joueur cours ou marche (l'obligeant donc à être accroupi pour ne pas augmenter son taux d'hémorragie).
 
 La vie pourrait infliger des pénalités de : 
- * Vision, avec une vue en noir et blanc à 1HP
+ * Vision, avec une vue en noir et blanc à 1HP avec un FOV élevé et un flou
  * De vitesse de déplacement, avec une vitesse réduite à 50% (par exemple) à 1HP
  * De contrôle, la sensibilité serait légèrement décalée avec un délai qui augmente avec un niveau de vie bas
+
+Les méditkits pourraient régénérer la vie au cours du temps, par exemple 1HP/s pendant une minute permet de régénérer 60% de la vie.
+
+## L'Armure
+L'armure serait de deux (ou trois) types différents : 
+ * Protection (en %): dégâts = dégâts - protection
+ * Absorbtion (en %): dégâts = dégâts - absorbtion x dégâts
+ * Ballistique (en %): dégâts = dégâts - ballistique x dégâts²
+
+Les armures pourraient être dotées d'un niveau d'HP dont dépendrait l'efficacité (avec efficacité de 100% à 100% et de 0% à 0%). Elles pourraient aussi avoir un second niveau de réduction des dégâts de l'armure (avec le système à trois niveau précédent). De plus, certaines armures pourraient donner des bonus de vitesse, de capacité de munition, etc...

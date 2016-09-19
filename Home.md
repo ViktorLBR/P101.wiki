@@ -19,9 +19,9 @@ Ces mises à jours couvrent le noyau C++ uniquement, l'éditeur et le jeu en lui
  * 0.1.3 : ajout SceneOpenGl pour SBL (version 1.1b)
 * 0.2 : support de l'interface (septembre)
  * 0.2.0 : support des slots et des lutins
- * 0.2.1 : amélioration du systèmes de lutin, optimisations des shaders (branche stable actuelle)
- * 0.2.2 : support des "lutins" récursifs (W.I.P/Dev)
- * 0.2.3 : support des boîtes de texte (W.I.P/Dev)
+ * 0.2.1 : amélioration du systèmes de lutin, optimisations des shaders
+ * 0.2.2 : support des boîtes de texte (branche master)
+ * 0.2.3 : support des "lutins" récursifs (W.I.P/Debug)
  * 0.2.4 : support des calques
  * 0.2.6 : implémentation de la ligne de commande
  * 0.2.7 : sbl/1.2

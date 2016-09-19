@@ -4,6 +4,7 @@ Le joueur doit survivre face à des zombies, des ennemis et des joueurs. Il peut
 
 ### Craft
 Modèle 1: Par système outils + 2 objets
+
 Modèle 2: Recettes standards
 
 ## FPS

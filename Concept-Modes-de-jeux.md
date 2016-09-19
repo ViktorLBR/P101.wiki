@@ -2,6 +2,10 @@
 ## Survie
 Le joueur doit survivre face à des zombies, des ennemis et des joueurs. Il peut looter des équipements mais démarre avec rien ou presque. Il pourrait aussi crafter des items, et construire des maisons.
 
+### Craft
+Modèle 1: Par système outils + 2 objets
+Modèle 2: Recettes standards
+
 ## FPS
 
 ### Domination

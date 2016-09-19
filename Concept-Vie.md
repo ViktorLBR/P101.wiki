@@ -19,3 +19,11 @@ L'armure serait de deux (ou trois) types différents :
  * Ballistique (en %): dégâts = dégâts - ballistique x dégâts²
 
 Les armures pourraient être dotées d'un niveau d'HP dont dépendrait l'efficacité (avec efficacité de 100% à 100% et de 0% à 0%). Elles pourraient aussi avoir un second niveau de réduction des dégâts de l'armure (avec le système à trois niveau précédent). De plus, certaines armures pourraient donner des bonus de vitesse, de capacité de munition, etc...
+
+## Les effets
+Les effets (de soins, de poison, etc...) pourrait fonctionner avec le modèle suivant : 
+ * Une valeur de quantité
+ * Une valeur d'absorbance indique quel pourcentage de la quantité est ajouté à la valeur d'effet par seconde
+ * La valeur d'effet, modifie la puissance de l'effet
+ * Une valeur de persistance, indique quel pourcentage de valeur d'effet est enlevé à chaque seconde
+Cela permet d'avoir des effets non immédiats, qui varient en fonction du temps.

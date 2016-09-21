@@ -24,6 +24,7 @@ Ces mises à jours couvrent le noyau C++ uniquement, l'éditeur et le jeu en lui
  * 0.2.3 : réorganisation des classes principales et ratio de caractères dynamiques
  * 0.2.4 : support des "lutins" récursif
  * 0.2.5 : implémentation de la ligne de commandes et sbl/1.1c (branche master)
+ * 0.2.6 : support sbl/1.2
 * 0.3 : interactions (fin septembre - début octobre)
  * 0.3.0 : gestion des hitboxes (rectangulaires/capsules/sphères)/C++
  * 0.3.1 : gestion physique (vitesse, gravité)/C++

@@ -15,7 +15,7 @@ Ces mises à jours couvrent le noyau C++ uniquement, l'éditeur et le jeu en lui
  * 0.1.0 : initial
  * 0.1.1a : implémentation du lua (avec sbl 1.0) + support des "maps" 
  * 0.1.1b : publication de ext0
- * 0.1.2 : support sbl 1.1a
+ * 0.1.2 : support sbl/1.1a
  * 0.1.3 : ajout SceneOpenGl pour SBL (version 1.1b)
 * 0.2 : support de l'interface (septembre)
  * 0.2.0 : support des slots et des lutins
@@ -23,7 +23,7 @@ Ces mises à jours couvrent le noyau C++ uniquement, l'éditeur et le jeu en lui
  * 0.2.2 : support des boîtes de texte et de la transparence
  * 0.2.3 : réorganisation des classes principales et ratio de caractères dynamiques
  * 0.2.4 : support des "lutins" récursif
- * 0.2.5 : implémentation de la ligne de commandes (branche master)
+ * 0.2.5 : implémentation de la ligne de commandes et sbl/1.1c (branche master)
 * 0.3 : interactions (fin septembre - début octobre)
  * 0.3.0 : gestion des hitboxes (rectangulaires/capsules/sphères)/C++
  * 0.3.1 : gestion physique (vitesse, gravité)/C++
